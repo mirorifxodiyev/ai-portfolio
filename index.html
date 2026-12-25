@@ -4,40 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Мирориф Ходиев — AI Engineer</title>
-<meta name="description" content="Мирориф Ходиев, AI Engineer: строю продукты вместе с AI-агентами — от технического задания до проверенного релиза. Çorvam, Fermam, платформа английского языка.">
+<meta name="description" content="Мирориф Ходиев, AI Engineer: строю продукты вместе с AI-агентами — от технического задания до проверенного релиза. Çorvam, Fermam и другие проекты.">
 <meta property="og:title" content="Мирориф Ходиев — AI Engineer">
-<meta property="og:description" content="Продукты, построенные с AI-агентами: ТЗ, этапы, тесты, отчёты.">
+<meta property="og:description" content="Продукты, построенные с AI-агентами: ТЗ, этапы, тысячи тестов, отчёты.">
 <meta property="og:image" content="https://mirorifxodiyev.github.io/ai-portfolio/assets/img/fermam-desktop.jpg">
-<meta name="theme-color" content="#F2F1F6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#100E19" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#06050B">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Onest:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<script>
-  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-</script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Перейти к содержанию</a>
 
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
 <header class="top">
   <div class="wrap top__row">
-    <a class="top__name" href="#" data-i18n="name">Мирориф Ходиев</a>
+    <a class="top__name" href="#"><span class="top__mark" aria-hidden="true"></span><span data-i18n="name">Мирориф Ходиев</span></a>
     <nav class="top__nav" aria-label="Разделы" data-i18n-aria="navAria">
       <a href="#process" data-i18n="nav.process">Подход</a>
       <a href="#projects" data-i18n="nav.projects">Проекты</a>
       <a href="#skills" data-i18n="nav.skills">Навыки</a>
       <a href="#contact" data-i18n="nav.contact">Контакты</a>
     </nav>
-    <div class="top__tools">
-      <div class="lang" role="group" aria-label="Язык / Til">
-        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
-        <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
-      </div>
-      <button type="button" class="theme" id="themeBtn" aria-label="Сменить тему" data-i18n-aria="theme">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3z" fill="currentColor"/></svg>
-      </button>
+    <div class="lang" role="group" aria-label="Язык / Til">
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
     </div>
   </div>
 </header>
@@ -46,62 +40,60 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap hero__grid">
-    <div class="hero__text">
-      <div class="hero__id">
-        <img src="assets/img/photo.jpg" width="56" height="56" alt="" class="hero__photo">
-        <p><strong data-i18n="name">Мирориф Ходиев</strong><br><span>AI Engineer</span></p>
-      </div>
-      <h1 class="hero__title" data-i18n="hero.title">Строю продукты вместе с&nbsp;AI&#8209;агентами. От&nbsp;технического задания до&nbsp;проверенного релиза.</h1>
-      <p class="hero__lead" data-i18n="hero.lead">Пишу ТЗ, по&nbsp;которому агент может работать без догадок, делю работу на&nbsp;этапы, распределяю зоны между несколькими агентами и&nbsp;принимаю этап только после тестов. Так собраны две платформы на&nbsp;Flutter и&nbsp;Supabase с&nbsp;тысячами автотестов.</p>
-      <div class="hero__cta">
-        <a class="btn btn--solid" href="#projects" data-i18n="hero.cta1">Смотреть проекты</a>
-        <a class="btn btn--line" href="https://t.me/KhodiyevMirorif" data-i18n="hero.cta2">Написать в Telegram</a>
-      </div>
+  <div class="wrap">
+    <p class="hero__role"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.role">AI Engineer, Ташкент</span></p>
+    <h1 class="hero__title" data-i18n="hero.title">Агенты пишут код. Я&nbsp;делаю так, чтобы ему можно было доверять.</h1>
+    <p class="hero__lead" data-i18n="hero.lead">Пишу техническое задание, по&nbsp;которому агент работает без догадок, делю проект на&nbsp;этапы, распределяю зоны между Claude, Codex и&nbsp;Antigravity и&nbsp;принимаю этап только после тестов.</p>
+    <div class="hero__cta">
+      <a class="btn btn--glow" href="#projects" data-i18n="hero.cta1">Смотреть проекты</a>
+      <a class="btn btn--ghost" href="https://t.me/KhodiyevMirorif" data-i18n="hero.cta2">Написать в Telegram</a>
     </div>
+  </div>
 
-    <figure class="run" aria-labelledby="run-cap">
-      <div class="run__bar">
-        <span class="run__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="run__file">corvam / bosqich-4</span>
-      </div>
-      <ol class="run__log">
-        <li style="--d:0"><b>spec</b><span data-i18n="run.l1">ТЗ v1.1: 16 разделов, правила для агента</span></li>
-        <li style="--d:1"><b>plan</b><span data-i18n="run.l2">этап 4 из 8: эксперты и статьи</span></li>
-        <li style="--d:2"><b>build</b><span data-i18n="run.l3">миграции, RLS-политики, экраны, функции</span></li>
-        <li style="--d:3" class="ok"><b>test</b><span data-i18n="run.l4">приложение 474, база 1452, функции 103: всё зелёное</span></li>
-        <li style="--d:4" class="ok"><b>bench</b><span data-i18n="run.l5">лента p95 111 мс при лимите 500 мс</span></li>
-        <li style="--d:5"><b>report</b><span data-i18n="run.l6">отчёт этапа и список принятых решений</span></li>
-        <li style="--d:6" class="gate"><b>gate</b><span data-i18n="run.l7">ждёт одобрения владельца</span></li>
-      </ol>
-      <figcaption id="run-cap" data-i18n="run.cap">Реальный цикл этапа из проекта Çorvam</figcaption>
+  <div class="wrap">
+    <figure class="system">
+      <canvas id="graph" aria-hidden="true"></canvas>
+      <figcaption class="system__cap" data-i18n="sys.cap">Так проходит каждый этап: задание, план, агенты, тесты, одобрение.</figcaption>
+      <dl class="system__stats">
+        <div><dd data-count="2615">2&nbsp;615</dd><dt data-i18n="sys.s1">автотестов в двух проектах</dt></div>
+        <div><dd data-count="3">3</dd><dt data-i18n="sys.s2">агента в одной команде</dt></div>
+        <div><dd><span data-count="111">111</span>&nbsp;<span data-i18n="ms">мс</span></dd><dt data-i18n="sys.s3">p95 ленты на 50 000 постов</dt></div>
+      </dl>
     </figure>
   </div>
 </section>
 
 <!-- PROCESS -->
-<section class="section" id="process">
-  <div class="wrap">
-    <h2 class="section__title" data-i18n="proc.title">Как я работаю с агентами</h2>
-    <p class="section__lead" data-i18n="proc.lead">Агент пишет код быстро. Моя работа — сделать так, чтобы он писал то, что нужно, и&nbsp;чтобы это можно было проверить.</p>
+<section class="section process" id="process">
+  <div class="wrap process__grid">
+    <div class="process__side">
+      <h2 class="section__title" data-i18n="proc.title">Как я работаю с агентами</h2>
+      <p class="section__lead" data-i18n="proc.lead">Агент пишет код быстро. Моя работа — чтобы он писал то, что нужно, и&nbsp;чтобы это можно было проверить.</p>
+      <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+    </div>
     <ol class="steps">
-      <li>
+      <li class="step">
+        <span class="step__n">01</span>
         <h3 data-i18n="proc.s1t">Техническое задание</h3>
-        <p data-i18n="proc.s1">Экраны, поля, формулы с&nbsp;примерами, роли и&nbsp;права. Отдельный раздел с&nbsp;правилами для агента: что нельзя выдумывать, где брать значения по&nbsp;умолчанию.</p>
+        <p data-i18n="proc.s1">Экраны, поля, формулы с&nbsp;примерами, роли и&nbsp;права. Отдельный раздел правил для агента: что нельзя выдумывать и&nbsp;где брать значения по&nbsp;умолчанию.</p>
       </li>
-      <li>
+      <li class="step">
+        <span class="step__n">02</span>
         <h3 data-i18n="proc.s2t">Этапы с&nbsp;остановкой</h3>
-        <p data-i18n="proc.s2">Работа делится на&nbsp;этапы. В&nbsp;конце каждого агент останавливается, пишет отчёт и&nbsp;ждёт одобрения, а&nbsp;не&nbsp;идёт дальше сам.</p>
+        <p data-i18n="proc.s2">В&nbsp;конце каждого этапа агент останавливается, пишет отчёт и&nbsp;ждёт одобрения, а&nbsp;не&nbsp;идёт дальше сам.</p>
       </li>
-      <li>
+      <li class="step">
+        <span class="step__n">03</span>
         <h3 data-i18n="proc.s3t">Несколько агентов</h3>
         <p data-i18n="proc.s3">Claude, Codex и&nbsp;Antigravity получают свои этапы и&nbsp;файлы, работают в&nbsp;отдельных ветках и&nbsp;задают вопросы друг другу через общий документ.</p>
       </li>
-      <li>
+      <li class="step">
+        <span class="step__n">04</span>
         <h3 data-i18n="proc.s4t">Проверка</h3>
         <p data-i18n="proc.s4">Этап не&nbsp;принят, пока не&nbsp;прошли тесты приложения и&nbsp;базы, замеры скорости и&nbsp;проверка на&nbsp;реальном телефоне.</p>
       </li>
-      <li>
+      <li class="step">
+        <span class="step__n">05</span>
         <h3 data-i18n="proc.s5t">Решения записаны</h3>
         <p data-i18n="proc.s5">Каждое решение, которое агент принял сам, попадает в&nbsp;список с&nbsp;причиной и&nbsp;планом отката. Его можно оспорить до&nbsp;следующего этапа.</p>
       </li>
@@ -110,113 +102,113 @@
 </section>
 
 <!-- PROJECTS -->
-<section class="section section--alt" id="projects">
+<section class="section" id="projects">
   <div class="wrap">
     <h2 class="section__title" data-i18n="proj.title">Проекты</h2>
     <p class="section__lead" data-i18n="proj.lead">Две платформы для животноводов, учебное приложение и&nbsp;автоматизация в&nbsp;Korzinka.</p>
 
     <!-- CORVAM -->
-    <article class="project project--lead" aria-labelledby="corvam-t">
-      <div class="project__head">
-        <img src="assets/img/corvam-logo.png" width="260" height="70" alt="Çorvam" class="project__logo">
-        <p class="tag" data-i18n="corvam.tag">Flutter для Android и Web, Supabase. Код закрыт</p>
-        <h3 class="project__title" id="corvam-t" data-i18n="corvam.title">Çorvam: рынок и сообщество животноводов</h3>
-        <p class="project__lead" data-i18n="corvam.lead">Объявления о&nbsp;скоте разбросаны по&nbsp;Telegram-группам: цены непрозрачны, доверия нет, опыт теряется. Çorvam собирает в&nbsp;одном месте рынок, чат, сообщество, экспертов и&nbsp;статьи с&nbsp;модерацией и&nbsp;админ-панелью.</p>
-      </div>
-
-      <div class="project__grid">
+    <article class="panel spot" aria-labelledby="corvam-t">
+      <div class="panel__head">
+        <div class="logo logo--wide"><img src="assets/img/corvam-logo.png" width="260" height="70" alt="Çorvam"></div>
         <div>
-          <h4 data-i18n="corvam.doneT">Что готово (этапы 0–4 из 8)</h4>
-          <ul class="ticks">
-            <li data-i18n="corvam.d1">Вход по SMS-коду, профиль, роли из отдельных источников</li>
-            <li data-i18n="corvam.d2">Рынок: объявления, фильтры, автоматическая модерация</li>
-            <li data-i18n="corvam.d3">Чат в реальном времени: фото, видео, голос, жалобы, блокировка</li>
-            <li data-i18n="corvam.d4">Сообщество: посты, вопросы, лучший ответ, подписки</li>
-            <li data-i18n="corvam.d5">Эксперты по диплому, статьи с проверкой админом</li>
-          </ul>
-          <h4 data-i18n="corvam.verT">Как проверено</h4>
-          <dl class="metrics">
-            <div><dd>474</dd><dt data-i18n="corvam.m1">тестов приложения</dt></div>
-            <div><dd>1&nbsp;452</dd><dt data-i18n="corvam.m2">тестов базы и RLS</dt></div>
-            <div><dd>103</dd><dt data-i18n="corvam.m3">теста серверных функций</dt></div>
+          <p class="tag" data-i18n="corvam.tag">Flutter для Android и Web, Supabase. Код закрыт</p>
+          <h3 class="panel__title" id="corvam-t" data-i18n="corvam.title">Çorvam: рынок и сообщество животноводов</h3>
+        </div>
+      </div>
+      <p class="panel__lead" data-i18n="corvam.lead">Объявления о&nbsp;скоте разбросаны по&nbsp;Telegram-группам: цены непрозрачны, доверия нет, опыт теряется. Çorvam собирает в&nbsp;одном месте рынок, чат, сообщество, экспертов и&nbsp;статьи с&nbsp;модерацией и&nbsp;админ-панелью.</p>
+
+      <div class="bento">
+        <div class="tile tile--tests">
+          <h4 data-i18n="corvam.verT">Тесты, все зелёные</h4>
+          <dl class="nums">
+            <div><dd data-count="474">474</dd><dt data-i18n="corvam.m1">приложение</dt></div>
+            <div><dd data-count="1452">1&nbsp;452</dd><dt data-i18n="corvam.m2">база и RLS</dt></div>
+            <div><dd data-count="103">103</dd><dt data-i18n="corvam.m3">серверные функции</dt></div>
           </dl>
-          <table class="bench">
-            <caption data-i18n="corvam.benchCap">Скорость, 95% запросов</caption>
-            <tbody>
-              <tr><th scope="row" data-i18n="corvam.b1">Лента: 50 000 постов, 200 000 комментариев</th><td>111 <span data-i18n="ms">мс</span></td><td class="lim" data-i18n="corvam.l500">лимит 500</td></tr>
-              <tr><th scope="row" data-i18n="corvam.b2">Статьи: 5 000 статей, 50 000 пользователей</th><td>81 <span data-i18n="ms">мс</span></td><td class="lim" data-i18n="corvam.l500">лимит 500</td></tr>
-              <tr><th scope="row" data-i18n="corvam.b3">Доставка сообщения в чате</th><td>812 <span data-i18n="ms">мс</span></td><td class="lim" data-i18n="corvam.l2000">лимит 2 000</td></tr>
-            </tbody>
-          </table>
         </div>
 
-        <div>
-          <h4 data-i18n="corvam.algoT">Где пригодилась аналитика</h4>
-          <p data-i18n="corvam.algo">Статистика цен по объявлениям. Медиана вместо среднего, выбросы отсекаются по IQR, от одного продавца берутся только 3 свежих объявления. Если данных мало, срез расширяется до региона, потом до страны.</p>
-<pre class="code"><code><span class="c">-- прогноз цены на неделю</span>
-m1       = <span class="k">median</span>(7 дней)      <span class="c">-- ≥ 3 объявл.</span>
-m0       = <span class="k">median</span>(прошлые 7 дней)
-trend    = <span class="k">clamp</span>((m1 - m0) / m0, -0.20, 0.20)
-forecast = m1 * (1 + trend)
+        <div class="tile tile--bench">
+          <h4 data-i18n="corvam.benchCap">Скорость, 95% запросов</h4>
+          <ul class="bars">
+            <li style="--v:111;--max:500"><span class="bars__label" data-i18n="corvam.b1">Лента: 50 000 постов</span><span class="bars__val">111 / 500 <span data-i18n="ms">мс</span></span><span class="bars__track"><i></i></span></li>
+            <li style="--v:81;--max:500"><span class="bars__label" data-i18n="corvam.b2">Статьи: 5 000 статей</span><span class="bars__val">81 / 500 <span data-i18n="ms">мс</span></span><span class="bars__track"><i></i></span></li>
+            <li style="--v:812;--max:2000"><span class="bars__label" data-i18n="corvam.b3">Сообщение в чате</span><span class="bars__val">812 / 2000 <span data-i18n="ms">мс</span></span><span class="bars__track"><i></i></span></li>
+          </ul>
+        </div>
 
-<span class="c">-- выбросы при выборке ≥ 8</span>
-<span class="k">keep</span> x <span class="k">in</span> [Q1 - 1.5·IQR ; Q3 + 1.5·IQR]</code></pre>
-          <p data-i18n="corvam.algo2">Похожие фото у разных продавцов ловятся по 64-битному pHash, слишком низкая цена — по отклонению от медианы. Такие объявления уходят в очередь модератору.</p>
-          <ul class="stack"><li>Flutter</li><li>Riverpod</li><li>Supabase</li><li>PostgreSQL</li><li>RLS</li><li>Edge Functions</li><li>pg_cron</li><li>FCM</li></ul>
+        <div class="tile tile--done">
+          <h4 data-i18n="corvam.doneT">Готово: этапы 0–4 из 8</h4>
+          <ul class="ticks">
+            <li data-i18n="corvam.d1">Вход по SMS-коду, профиль, роли</li>
+            <li data-i18n="corvam.d2">Рынок с автоматической модерацией</li>
+            <li data-i18n="corvam.d3">Чат: фото, видео, голос, жалобы</li>
+            <li data-i18n="corvam.d4">Сообщество: посты, вопросы, подписки</li>
+            <li data-i18n="corvam.d5">Эксперты и статьи с проверкой</li>
+          </ul>
+        </div>
+
+        <div class="tile tile--algo">
+          <h4 data-i18n="corvam.algoT">Статистика цен</h4>
+          <p data-i18n="corvam.algo">Медиана вместо среднего, выбросы по IQR, от продавца только 3 свежих объявления. Мало данных — срез расширяется до региона и страны. Похожие фото ловятся по 64-битному pHash.</p>
+<pre class="code"><code><span class="c">-- weekly price forecast</span>
+trend    = <span class="k">clamp</span>((m1 - m0) / m0, -0.2, 0.2)
+forecast = m1 * (1 + trend)
+<span class="k">keep</span> x <span class="k">in</span> [Q1 - 1.5·IQR, Q3 + 1.5·IQR]</code></pre>
         </div>
       </div>
+      <ul class="stack"><li>Flutter</li><li>Riverpod</li><li>Supabase</li><li>PostgreSQL</li><li>RLS</li><li>Edge Functions</li><li>pg_cron</li><li>FCM</li></ul>
     </article>
 
     <!-- FERMAM -->
-    <article class="project" aria-labelledby="fermam-t">
-      <div class="project__head">
-        <p class="tag" data-i18n="fermam.tag">Flutter для Android и Windows. Код закрыт</p>
-        <h3 class="project__title" id="fermam-t" data-i18n="fermam.title">Fermam: учёт фермы, который строили три агента</h3>
-        <p class="project__lead" data-i18n="fermam.lead">Приложение для небольших ферм: животные, взвешивания, рационы, склад, финансы, ветеринария. Работает без интернета и синхронизируется, когда появляется связь.</p>
-      </div>
-      <div class="shots">
-        <img class="shots__desk" src="assets/img/fermam-desktop.jpg" width="1920" height="1009" loading="lazy" alt="Fermam на Windows: поголовье, привес, расходы, график веса и остаток корма" data-i18n-alt="fermam.alt1">
-        <img class="shots__phone" src="assets/img/fermam-forecast.jpg" width="784" height="1362" loading="lazy" alt="Fermam на Android: прогноз веса по тренду взвешиваний" data-i18n-alt="fermam.alt2">
-        <img class="shots__phone" src="assets/img/fermam-finance.jpg" width="784" height="1362" loading="lazy" alt="Fermam на Android: расходы за месяц по категориям" data-i18n-alt="fermam.alt3">
-      </div>
-      <p class="caption" data-i18n="fermam.cap">Скриншоты на демо-данных.</p>
-      <div class="project__grid">
+    <article class="panel spot" aria-labelledby="fermam-t">
+      <div class="panel__head">
+        <div class="logo"><img src="assets/img/fermam-logo.png" width="96" height="96" alt="Fermam"></div>
         <div>
-          <h4 data-i18n="fermam.agentsT">Как делили работу</h4>
-          <p data-i18n="fermam.agents">Версия 3 разбита на 9 этапов. Claude отвечал за базу, синхронизацию и серверные функции, Codex и Antigravity — за экраны и модули. У каждого свой рабочий каталог и ветка, в main попадало только после rebase и проверки. Вопросы между агентами шли через общий файл. Когда двое выбыли, их этапы и файлы перешли к оставшемуся агенту без остановки проекта.</p>
-          <p data-i18n="fermam.found">Проверка на телефоне нашла ошибку, которой не было в тестах: в release-сборке оптимизатор вырезал код получения push-токена. Её исправили и проверили на устройстве.</p>
-        </div>
-        <div>
-          <dl class="metrics metrics--col">
-            <div><dd>586</dd><dt data-i18n="fermam.m1">автотестов</dt></div>
-            <div><dd>27</dd><dt data-i18n="fermam.m2">миграций схемы PostgreSQL</dt></div>
-            <div><dd>5</dd><dt data-i18n="fermam.m3">ролей с разными правами</dt></div>
-            <div><dd>3</dd><dt data-i18n="fermam.m4">языка интерфейса</dt></div>
-          </dl>
-          <ul class="stack"><li>Flutter</li><li>PowerSync</li><li>Supabase</li><li>Firebase</li><li>Edge Functions</li></ul>
+          <p class="tag" data-i18n="fermam.tag">Flutter для Android и Windows. Код закрыт</p>
+          <h3 class="panel__title" id="fermam-t" data-i18n="fermam.title">Fermam: учёт фермы, который строили три агента</h3>
         </div>
       </div>
+      <p class="panel__lead" data-i18n="fermam.lead">Приложение для небольших ферм: животные, взвешивания, рационы, склад, финансы, ветеринария. Работает без интернета и синхронизируется, когда появляется связь.</p>
+
+      <div class="fermam">
+        <div class="lanes">
+          <h4 data-i18n="fermam.agentsT">Как агенты делили работу</h4>
+          <div class="lane lane--a"><b>Claude</b><span data-i18n="fermam.la">база, синхронизация, серверные функции</span></div>
+          <div class="lane lane--b"><b>Codex</b><span data-i18n="fermam.lb">модули и экраны, этапы 2, 5, 8</span></div>
+          <div class="lane lane--c"><b>Antigravity</b><span data-i18n="fermam.lc">экраны, переводы, навигация</span></div>
+          <p data-i18n="fermam.agents">У каждого свой каталог и ветка, в main — только после rebase и проверки. Вопросы шли через общий файл. Когда двое выбыли, их этапы перешли к оставшемуся агенту без остановки проекта.</p>
+          <p class="note" data-i18n="fermam.found">Проверка на телефоне нашла ошибку, которой не было в тестах: в release-сборке оптимизатор вырезал получение push-токена.</p>
+        </div>
+        <div class="shots">
+          <img class="shots__desk" src="assets/img/fermam-desktop.jpg" width="1920" height="1009" loading="lazy" alt="Fermam на Windows: поголовье, привес, расходы, график веса и остаток корма" data-i18n-alt="fermam.alt1">
+          <img class="shots__phone shots__phone--1" src="assets/img/fermam-forecast.jpg" width="784" height="1362" loading="lazy" alt="Fermam на Android: прогноз веса по тренду взвешиваний" data-i18n-alt="fermam.alt2">
+          <img class="shots__phone shots__phone--2" src="assets/img/fermam-finance.jpg" width="784" height="1362" loading="lazy" alt="Fermam на Android: расходы за месяц по категориям" data-i18n-alt="fermam.alt3">
+        </div>
+      </div>
+      <dl class="nums nums--row">
+        <div><dd data-count="586">586</dd><dt data-i18n="fermam.m1">автотестов</dt></div>
+        <div><dd data-count="27">27</dd><dt data-i18n="fermam.m2">миграций PostgreSQL</dt></div>
+        <div><dd data-count="5">5</dd><dt data-i18n="fermam.m3">ролей с разными правами</dt></div>
+        <div><dd data-count="3">3</dd><dt data-i18n="fermam.m4">языка интерфейса</dt></div>
+      </dl>
+      <ul class="stack"><li>Flutter</li><li>PowerSync</li><li>Supabase</li><li>Firebase</li><li>Edge Functions</li></ul>
     </article>
 
-    <!-- SMALLER -->
-    <div class="pair">
-      <article class="card" aria-labelledby="eng-t">
-        <img src="assets/img/english-150.jpg" width="1440" height="900" loading="lazy" alt="Платформа «150 дней английского»: план дня, интервальные повторения, тетрадь ошибок" data-i18n-alt="eng.alt">
-        <div class="card__body">
-          <p class="tag" data-i18n="eng.tag">React 19 и TypeScript, открыт для всех</p>
-          <h3 class="card__title" id="eng-t" data-i18n="eng.title">150 дней американского английского</h3>
-          <p data-i18n="eng.text">Офлайн-курс от A0 до B1/B2 для тех, кто переезжает в США: 150 дней по 5 часов, произношение через Web Speech API, интервальные повторения (+1, +3, +7, +14, +30 дней) и тетрадь ошибок, которая держит слово, пока его не угадают 3 раза подряд.</p>
-          <a class="link" href="https://mirorifxodiyev.github.io/150-kunlik-ingliz-tili/" data-i18n="eng.link">Открыть приложение</a>
-        </div>
+    <div class="duo">
+      <article class="card spot" aria-labelledby="eng-t">
+        <div class="card__img"><img src="assets/img/english-150.jpg" width="1440" height="900" loading="lazy" alt="Платформа «150 дней английского»: план дня, интервальные повторения, тетрадь ошибок" data-i18n-alt="eng.alt"></div>
+        <p class="tag" data-i18n="eng.tag">React 19 и TypeScript, открыт для всех</p>
+        <h3 class="card__title" id="eng-t" data-i18n="eng.title">150 дней американского английского</h3>
+        <p data-i18n="eng.text">Офлайн-курс от A0 до B1/B2 для переезжающих в США: произношение через Web Speech API, интервальные повторения (+1, +3, +7, +14, +30 дней) и тетрадь ошибок.</p>
+        <a class="link" href="https://mirorifxodiyev.github.io/150-kunlik-ingliz-tili/" data-i18n="eng.link">Открыть приложение</a>
       </article>
-      <article class="card card--text" aria-labelledby="bot-t">
-        <div class="card__body">
-          <p class="tag" data-i18n="bot.tag">Внедрено в Korzinka</p>
-          <h3 class="card__title" id="bot-t" data-i18n="bot.title">Telegram-бот для заявок сотрудников</h3>
-          <p data-i18n="bot.text">Бумажные заявки на ротацию заменил бот на Python (aiogram): заявка по шагам, запись в PostgreSQL с историей статусов, выгрузка в Google Sheets. Им пользуются около 300 сотрудников.</p>
-          <p class="big"><strong>~300</strong> <span data-i18n="bot.users">пользователей</span></p>
-          <ul class="stack"><li>Python</li><li>aiogram</li><li>PostgreSQL</li><li>Google Sheets API</li></ul>
-        </div>
+      <article class="card spot" aria-labelledby="bot-t">
+        <p class="tag" data-i18n="bot.tag">Внедрено в Korzinka</p>
+        <h3 class="card__title" id="bot-t" data-i18n="bot.title">Telegram-бот для заявок сотрудников</h3>
+        <p data-i18n="bot.text">Бумажные заявки на ротацию заменил бот на Python (aiogram): заявка по шагам, запись в PostgreSQL с историей статусов, выгрузка в Google Sheets.</p>
+        <p class="big"><strong>~<span data-count="300">300</span></strong><span data-i18n="bot.users">пользователей</span></p>
+        <ul class="stack"><li>Python</li><li>aiogram</li><li>PostgreSQL</li><li>Google Sheets API</li></ul>
       </article>
     </div>
   </div>
@@ -227,17 +219,17 @@ forecast = m1 * (1 + trend)
   <div class="wrap">
     <h2 class="section__title" data-i18n="skills.title">Навыки</h2>
     <div class="skills">
-      <div>
+      <div class="skill spot">
         <h3 data-i18n="skills.aiT">AI-инженерия</h3>
         <ul>
           <li data-i18n="skills.ai1">Claude Code, Codex, Antigravity</li>
           <li data-i18n="skills.ai2">ТЗ и правила для агентов, разбивка на этапы</li>
-          <li data-i18n="skills.ai3">Работа нескольких агентов: ветки, зоны, обмен вопросами</li>
+          <li data-i18n="skills.ai3">Работа нескольких агентов: ветки, зоны, вопросы</li>
           <li data-i18n="skills.ai4">Skills и инструменты агента (MCP), Claude API</li>
           <li data-i18n="skills.ai5">Приёмка по тестам, замерам и проверке на устройстве</li>
         </ul>
       </div>
-      <div>
+      <div class="skill spot">
         <h3 data-i18n="skills.dataT">Данные</h3>
         <ul>
           <li data-i18n="skills.d1">SQL, PostgreSQL: CTE, оконные функции, RLS</li>
@@ -246,7 +238,7 @@ forecast = m1 * (1 + trend)
           <li data-i18n="skills.d4">Power BI: DAX, Power Query, KPI-дашборды</li>
         </ul>
       </div>
-      <div>
+      <div class="skill spot">
         <h3 data-i18n="skills.prodT">Продукт</h3>
         <ul>
           <li data-i18n="skills.p1">Flutter, Dart, Riverpod</li>
@@ -256,22 +248,16 @@ forecast = m1 * (1 + trend)
         </ul>
       </div>
     </div>
-
-    <div class="bg">
-      <p data-i18n="bg.text">До этого четыре года в операционном управлении магазинами Korzinka: смены, кассовая дисциплина, KPI. Отсюда привычка начинать с процесса и данных, а не с кода.</p>
-      <a class="link" href="https://mirorifxodiyev.github.io/portfolio/" data-i18n="bg.link">Портфолио Data Analyst</a>
-    </div>
+    <p class="bg" data-i18n="bg.text">До этого четыре года в операционном управлении магазинами Korzinka: смены, кассовая дисциплина, KPI. Отсюда привычка начинать с процесса и данных, а не с кода.</p>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="section section--ink" id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2 class="section__title" data-i18n="contact.title">Есть задача для агентов?</h2>
-      <p class="section__lead" data-i18n="contact.lead">Быстрее всего отвечаю в Telegram.</p>
-      <a class="btn btn--solid" href="https://t.me/KhodiyevMirorif" data-i18n="hero.cta2">Написать в Telegram</a>
-    </div>
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <h2 class="contact__title" data-i18n="contact.title">Есть задача для агентов?</h2>
+    <p class="contact__lead" data-i18n="contact.lead">Быстрее всего отвечаю в Telegram.</p>
+    <a class="btn btn--glow btn--big" href="https://t.me/KhodiyevMirorif" data-i18n="hero.cta2">Написать в Telegram</a>
     <ul class="links">
       <li><span>Telegram</span><a href="https://t.me/KhodiyevMirorif">@KhodiyevMirorif</a></li>
       <li><span>Email</span><a href="mailto:mirorifxodiyev231@gmail.com">mirorifxodiyev231@gmail.com</a></li>
@@ -283,7 +269,7 @@ forecast = m1 * (1 + trend)
 </section>
 </main>
 
-<footer class="foot"><div class="wrap"><p><span>© 2026</span> <span data-i18n="name">Мирориф Ходиев</span></p></div></footer>
+<footer class="foot"><div class="wrap"><p>© 2026 <span data-i18n="name">Мирориф Ходиев</span></p></div></footer>
 
 <script src="i18n.js"></script>
 <script src="main.js"></script>
